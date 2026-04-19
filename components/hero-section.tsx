@@ -42,6 +42,7 @@ export function HeroSection({ children }: HeroSectionProps) {
             width={180}
             height={60}
             className="brightness-0 invert opacity-95 drop-shadow-[0_0_15px_rgba(255,255,255,0.3)] transition-transform duration-700 hover:scale-105 relative z-10"
+            priority
           />
         </motion.div>
       </div>

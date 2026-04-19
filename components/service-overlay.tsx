@@ -3,16 +3,19 @@
 import { motion, AnimatePresence } from "framer-motion"
 import { X } from "lucide-react"
 import { useEffect } from "react"
+import dynamic from "next/dynamic"
 import type { ServiceType } from "@/app/page"
 import { useLanguage } from "@/contexts/language-context"
-import { RoomsContent } from "@/components/content/rooms-content"
-import { FoodContent } from "@/components/content/food-content"
-import { SpaContent } from "@/components/content/spa-content"
-import { DiscoverContent } from "@/components/content/discover-content"
-import { ServicesContent } from "@/components/content/services-content"
-import { ActivitiesContent } from "@/components/content/activities-content"
-import { ContactContent } from "@/components/content/contact-content"
-import { ReviewsContent } from "@/components/content/reviews-content"
+
+// Dynamically import content components for Code Splitting
+const RoomsContent = dynamic(() => import("@/components/content/rooms-content").then(mod => mod.RoomsContent))
+const FoodContent = dynamic(() => import("@/components/content/food-content").then(mod => mod.FoodContent))
+const SpaContent = dynamic(() => import("@/components/content/spa-content").then(mod => mod.SpaContent))
+const DiscoverContent = dynamic(() => import("@/components/content/discover-content").then(mod => mod.DiscoverContent))
+const ServicesContent = dynamic(() => import("@/components/content/services-content").then(mod => mod.ServicesContent))
+const ActivitiesContent = dynamic(() => import("@/components/content/activities-content").then(mod => mod.ActivitiesContent))
+const ContactContent = dynamic(() => import("@/components/content/contact-content").then(mod => mod.ContactContent))
+const ReviewsContent = dynamic(() => import("@/components/content/reviews-content").then(mod => mod.ReviewsContent))
 
 interface ServiceOverlayProps {
   activeService: ServiceType

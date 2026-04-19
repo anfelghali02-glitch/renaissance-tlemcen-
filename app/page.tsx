@@ -7,7 +7,9 @@ import { IntroAnimation } from "@/components/intro-animation"
 import { HeroSection } from "@/components/hero-section"
 import { WeatherWidget } from "@/components/weather-widget"
 import { ServiceMenu } from "@/components/service-menu"
-import { ServiceOverlay } from "@/components/service-overlay"
+import dynamic from "next/dynamic"
+
+const ServiceOverlay = dynamic(() => import("@/components/service-overlay").then(mod => mod.ServiceOverlay), { ssr: false })
 
 export type ServiceType = 
   | "rooms" 

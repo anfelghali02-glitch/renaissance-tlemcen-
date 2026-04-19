@@ -6,13 +6,15 @@ import './globals.css'
 const montserrat = Montserrat({ 
   subsets: ["latin"],
   weight: ['300', '400', '500', '600', '700'],
-  variable: '--font-montserrat'
+  variable: '--font-montserrat',
+  display: 'swap',
 });
 
 const cinzel = Cinzel({ 
   subsets: ["latin"],
   weight: ['400', '500', '600', '700'],
-  variable: '--font-cinzel'
+  variable: '--font-cinzel',
+  display: 'swap',
 });
 
 export const metadata: Metadata = {
