@@ -58,7 +58,7 @@ export function HeroSection({ children }: HeroSectionProps) {
           <p className="text-xs md:text-sm tracking-[0.3em] md:tracking-[0.4em] text-primary/90 font-semibold uppercase mb-4 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
             {t("five_star_hotel") !== "five_star_hotel" ? t("five_star_hotel") : "Hôtel 5 Étoiles"}
           </p>
-          <h1 className="font-serif text-5xl md:text-6xl lg:text-[6.5rem] leading-[1.1] text-white tracking-wide mb-6 drop-shadow-[0_5px_15px_rgba(0,0,0,0.6)]">
+          <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[6.5rem] leading-[1.1] text-white tracking-wide mb-6 drop-shadow-[0_5px_15px_rgba(0,0,0,0.6)]">
             Renaissance<br />Tlemcen
           </h1>
           <div className="w-24 h-[3px] bg-gradient-to-r from-transparent via-primary to-transparent mx-auto mb-6 opacity-80" />

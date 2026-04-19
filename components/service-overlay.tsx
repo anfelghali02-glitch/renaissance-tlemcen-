@@ -1,7 +1,7 @@
 "use client"
 
 import { motion, AnimatePresence } from "framer-motion"
-import { X } from "lucide-react"
+import { X, ChevronLeft, ChevronRight } from "lucide-react"
 import { useEffect } from "react"
 import dynamic from "next/dynamic"
 import type { ServiceType } from "@/app/page"
@@ -71,16 +71,17 @@ export function ServiceOverlay({ activeService, onClose }: ServiceOverlayProps) 
           transition={{ duration: 0.3 }}
           className="fixed inset-0 z-50 bg-background/98 backdrop-blur-xl overflow-y-auto"
         >
-          {/* Close Button */}
+          {/* Back Button */}
           <motion.button
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.8 }}
+            initial={{ opacity: 0, x: dir === 'rtl' ? 20 : -20 }}
+            animate={{ opacity: 1, x: 0 }}
+            exit={{ opacity: 0, x: dir === 'rtl' ? 20 : -20 }}
             transition={{ delay: 0.2 }}
             onClick={onClose}
-            className={`fixed top-6 ${dir === 'rtl' ? 'left-6' : 'right-6'} z-50 w-12 h-12 rounded-full bg-card/50 backdrop-blur-xl border border-glass-border flex items-center justify-center text-primary hover:bg-primary hover:text-background transition-all duration-300`}
+            className={`fixed top-6 md:top-8 ${dir === 'rtl' ? 'right-6 md:right-8' : 'left-6 md:left-8'} z-50 px-4 md:px-5 py-2.5 rounded-full bg-card/60 backdrop-blur-xl border border-primary/20 flex items-center gap-2 text-primary hover:bg-primary hover:text-background transition-all duration-300 shadow-[0_4px_20px_rgba(0,0,0,0.5)]`}
           >
-            <X className="w-6 h-6" />
+            {dir === 'rtl' ? <ChevronRight className="w-5 h-5" /> : <ChevronLeft className="w-5 h-5" />}
+            <span className="font-semibold text-xs md:text-sm tracking-widest uppercase mt-0.5">{t('back')}</span>
           </motion.button>
 
           {/* Content */}

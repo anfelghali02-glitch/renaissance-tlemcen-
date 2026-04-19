@@ -46,7 +46,7 @@ export function IntroAnimation({ show }: IntroAnimationProps) {
                 animate={{ width: "100%" }}
                 transition={{ duration: 2.5, ease: "easeOut" }}
               >
-                <h1 className="font-serif text-2xl md:text-4xl lg:text-5xl text-primary tracking-[0.25em] whitespace-nowrap">
+                <h1 className="font-serif text-[1rem] flex sm:text-2xl md:text-4xl lg:text-5xl text-primary tracking-[0.15em] sm:tracking-[0.25em] whitespace-nowrap">
                   RENAISSANCE TLEMCEN
                 </h1>
               </motion.div>
