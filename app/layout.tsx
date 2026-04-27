@@ -55,7 +55,7 @@ export default function RootLayout({
     <html lang="fr" className={`${montserrat.variable} ${cinzel.variable}`}>
       <body className="font-sans antialiased bg-background text-foreground">
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        <Analytics />
       </body>
     </html>
   )
